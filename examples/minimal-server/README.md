@@ -110,6 +110,10 @@ from fabric_mcp_common.metrics import dashboard_path
 print(dashboard_path())
 ```
 
+To serve that Grafana to FABRIC staff, put it behind CILogon with
+[`../grafana-behind-cilogon/`](../grafana-behind-cilogon/): Vouch Proxy plus a FABRIC role
+check, as copy-in nginx snippets. Do not publish Grafana's port directly.
+
 ## Next steps this skeleton leaves out
 
 - **CI.** A clean `pip install -r requirements.txt` plus an import check, on every

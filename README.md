@@ -46,6 +46,11 @@ rate-limit key may only come from unforgeable inputs, and why `X-Forwarded-For` 
 never one of them. This library's own test suite resolves every symbol the example
 imports, so an API change here fails *this* repo rather than someone else's build.
 
+[`examples/grafana-behind-cilogon/`](examples/grafana-behind-cilogon/) is the access layer for
+the dashboard: Grafana at `/grafana/` behind Vouch Proxy (CILogon) and a FABRIC Core API role
+check, as nginx snippets to copy in. Its tests keep the Core API lookups verifying the
+certificate and every Grafana location behind the check.
+
 ---
 
 ## Install
